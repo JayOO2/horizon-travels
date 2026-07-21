@@ -46,13 +46,21 @@ npm run app:android:local
 ```
 See `jetwing-frontend/STORE-RELEASE.md`.
 
-### iOS app (Mac only)
+### iOS app (Mac only) — one command
+
+```bash
+chmod +x SETUP-MAC.sh
+./SETUP-MAC.sh --api-url https://api.yourdomain.com/api
+```
+
+Full guide: **[SETUP-MAC.md](./SETUP-MAC.md)**
+
+Manual:
 ```bash
 cd jetwing-frontend
 npm install
 npm install @capacitor/ios
 npx cap add ios
-# set production API in .env.production
 npm run app:ios
 ```
 
